@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiba Gadgets</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Kiba Gadgets - Your trusted source for the latest gadgets, electronics, and tech accessories at affordable prices.">
+  <meta name="keywords" content="Kiba Gadgets, gadgets in Nigeria, electronics, mobile phones, laptops, accessories, buy gadgets online">
+  <meta name="author" content="Kiba Gadgets">
+
+  <!-- Open Graph (for social media sharing) -->
+  <meta property="og:title" content="Kiba Gadgets">
+  <meta property="og:description" content="Your trusted source for the latest gadgets and tech accessories.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.kibagadgets.com">
+  <meta property="og:image" content="https://www.kibagadgets.com/logo.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kiba Gadgets">
+  <meta name="twitter:description" content="Shop the latest gadgets and electronics with Kiba Gadgets.">
+  <meta name="twitter:image" content="https://www.kibagadgets.com/logo.png">
+
+  <!-- Favicon (SVG as Base64) -->
+  <link rel="icon" type="image/svg+xml" 
+    href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="%23002147" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="22" x2="16" y2="22"/><line x1="12" y1="16" x2="12" y2="22"/></svg>' />
+
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+<body style="background-color: #b6ccf3;">
+
+  <!-- Loader -->
+  <div class="spinner-overlay" id="loader">
+    <div class="double-bounce1"></div>
+    <div class="double-bounce2"></div>
+  </div>
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary-gradient sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <!-- SVG Logo -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" 
+           viewBox="0 0 24 24" fill="none" stroke="#ffffff" 
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+           class="me-2">
+        <rect x="2" y="2" width="20" height="14" rx="2" ry="2"></rect>
+        <line x1="8" y1="22" x2="16" y2="22"></line>
+        <line x1="12" y1="16" x2="12" y2="22"></line>
+      </svg>
+      Kiba Gadgets
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link active">About</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item">
+          <a href="cart.html" class="btn btn-outline-light ms-3">
+            🛒 Cart <span id="cartCount" class="badge bg-light text-dark">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <!-- end of nav -->
+
+  <!-- Cart Section -->
+  <div class="container mt-5">
+    <h1>Your Cart</h1>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cartItems"></tbody>
+    </table>
+    <h3 id="totalPrice"></h3>
+    <button id="checkoutBtn" class="btn btn-success">Checkout via WhatsApp</button>
+  </div>
+
+  <!-- Testimonials Section -->
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">What Our Customers Say</h2>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <!-- Testimonial 1 -->
+        <div class="carousel-item active text-center">
+          <blockquote class="blockquote">
+            <p class="mb-4">"Great service! My order arrived quickly and in perfect condition."</p>
+            <footer class="blockquote-footer">Chinedu from Lagos</footer>
+          </blockquote>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="carousel-item text-center">
+          <blockquote class="blockquote">
+            <p class="mb-4">"Kiba Gadgets has the best prices and top-notch customer support."</p>
+            <footer class="blockquote-footer">Amara from Abuja</footer>
+          </blockquote>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="carousel-item text-center">
+          <blockquote class="blockquote">
+            <p class="mb-4">"I love shopping here. Smooth checkout via WhatsApp, very convenient!"</p>
+            <footer class="blockquote-footer">Tunde from Port Harcourt</footer>
+          </blockquote>
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Delivery Partners Section -->
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Our Delivery Partners</h2>
+  <div class="row text-center">
+    <div class="col-md-3 col-6 mb-4">
+      <img src="img/guo.jpeg" alt="DHL" class="img-fluid mb-2" style="max-height: 60px;">
+      <p>GUO Transport</p>
+    </div>
+    <div class="col-md-3 col-6 mb-4">
+      <img src="img/gig.png" alt="FedEx" class="img-fluid mb-2" style="max-height: 60px;">
+      <p>GIG Logistics</p>
+    </div>
+    <div class="col-md-3 col-6 mb-4">
+      <img src="img/young.jpeg" alt="ABC Transport" class="img-fluid mb-2" style="max-height: 60px;">
+      <p>the young Transport</p>
+    </div>
+    <div class="col-md-3 col-6 mb-4">
+      <img src="img/abc.png" alt="GIG Logistics" class="img-fluid mb-2" style="max-height: 60px;">
+      <p>ABC Logistics</p>
+    </div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-primary-gradient text-white text-center mt-5" style="position: relative; bottom: -2rem; width: 100%;">
+    <p class="m-0">© Kiba Gadgets 2025</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    // Hide loader when page fully loads
+    window.addEventListener("load", function() {
+      document.getElementById("loader").style.display = "none";
+    });
+  </script>
+</body>
+</html>
